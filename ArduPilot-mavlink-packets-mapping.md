@@ -38,3 +38,20 @@ Arduplane - https://github.com/ArduPilot/ardupilot/blob/8a6661eeebad08f9420be40b
 `// value if possible:`
 
 *2 - Relative height and true height (elevation from terrain) shound be sent in the altitude message, but arduplane doesn't do that
+
+
+***
+
+**Mavlink inspector**
+
+arduplane
+![изображение](https://user-images.githubusercontent.com/37814163/130930067-b80ff74e-50de-47a6-acea-ac25007aef37.png)
+
+arducopter
+![изображение](https://user-images.githubusercontent.com/37814163/130930214-85b77519-8f43-4329-8d62-4b591adeddfb.png)
+
+px4 jmavsim copter
+![изображение](https://user-images.githubusercontent.com/37814163/130930287-dc070ef0-5dbc-4eaf-abf9-60a98bd55ad3.png)
+
+px4 gazebo plane
+![изображение](https://user-images.githubusercontent.com/37814163/130930298-68a31abe-dae7-407a-9eec-bc0651d1dd09.png)

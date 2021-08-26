@@ -18,9 +18,9 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | gs                 | vfr_hud.groundspeed |   | gps_raw.vel / 100  |  |
 | ias                | ?vfr_hud.airspeed |  |           |  |
 | tas                | *1                    |  |           |  |
+| climb              | vfr_hud.climb      |  |           |  |
 | ?satelliteAltitude | altitude.altitude_amsl | / 1000 | global_position.alt |  |
 | ?relativeHeight    | altitude.altitude_relative *2  |  |           |  |
-| climb              | vfr_hud.climb      |  |           |  |
 | ?elevation         | altitude.altitude_terrain *2 |  | rangefinder.distance *3 |  |
 | wp                 |                     |  |           |  |
 | wpDistance         |                     |  |           |  |

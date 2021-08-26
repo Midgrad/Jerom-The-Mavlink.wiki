@@ -1,8 +1,8 @@
-**ArduPlane telemetry messages**
+**Mavlink telemetry messages**
 
 params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode  
 
-|**kjarni parameter**| **Plane parameter** | transformation  |  |  |
+|**kjarni parameter**| **Mavlink parameter** | transformation  |  |  |
 | ------------------ | ------------------- | ------- | --------- | --------------- |
 | callsign           |                     |  |           |  |
 | type               | heartbeat.type      |  |           |  |

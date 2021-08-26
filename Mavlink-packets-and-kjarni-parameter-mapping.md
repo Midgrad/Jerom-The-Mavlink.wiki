@@ -2,7 +2,7 @@
 
 params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode  
 
-|**kjarni parameter**| **Mavlink parameter** | transformation  |  |  |
+|**kjarni parameter**| **Mavlink parameter** | transformation  | backup | note |
 | ------------------ | ------------------- | ------- | --------- | --------------- |
 | callsign           |                     |  |           |  |
 | type               | heartbeat.type      |  |           |  |
@@ -11,17 +11,17 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | modes              |                     | |           |  |
 | pitch              | attitude.pitch  | * 180 / PI||  |
 | roll               | attitude.roll      | * 180 / PI| |  | 
-| heading            | global_position.hdg | / 100 |    |  | 
+| heading            | global_position.hdg | / 100 |    | qgc uses attitude.roll | 
 | course             | gps_raw.cog         | / 100 |    |  |
 | latitude           | global_position.lat | / 1e7 |   |  |
 | longitude          | global_position.lon | / 1e7 |   |  |
 | gs                 | gps_raw.vel         |  / 100 |           |  |
 | ias                | ?vfr_hud.airspeed |  |           |  |
 | tas                | *1                    |  |           |  |
-| ?satelliteAltitude | global_position.alt | / 1000 |           |  |
-| ?relativeHeight    | *2                    |  |           |  |
+| ?satelliteAltitude | altitude.altitude_amsl | / 1000 | global_position.alt |  |
+| ?relativeHeight    | altitude.altitude_relative *2  |  |           |  |
 | climb              |  vfr_hud.climb      |  |           |  |
-| ?elevation         | *2                  |  |           |  |
+| ?elevation         | altitude.altitude_terrain *2 |  |           |  |
 | wp                 |                     |  |           |  |
 | wpDistance         |                     |  |           |  |
 | homeDistance       |                     |  |           |  |

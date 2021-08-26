@@ -11,17 +11,17 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | modes              |                     | |           |  |
 | pitch              | attitude.pitch  | * 180 / PI||  |
 | roll               | attitude.roll      | * 180 / PI| |  | 
-| heading            | global_position.hdg | / 100 |    | qgc uses attitude.roll | 
+| heading            | attitude.yaw | * 180 / PI |  global_position.hdg/ 100  |  | 
 | course             | gps_raw.cog         | / 100 |    |  |
 | latitude           | global_position.lat | / 1e7 |   |  |
 | longitude          | global_position.lon | / 1e7 |   |  |
-| gs                 | gps_raw.vel         |  / 100 |           |  |
+| gs                 | vfr_hud.groundspeed |   | gps_raw.vel / 100  |  |
 | ias                | ?vfr_hud.airspeed |  |           |  |
 | tas                | *1                    |  |           |  |
 | ?satelliteAltitude | altitude.altitude_amsl | / 1000 | global_position.alt |  |
 | ?relativeHeight    | altitude.altitude_relative *2  |  |           |  |
-| climb              |  vfr_hud.climb      |  |           |  |
-| ?elevation         | altitude.altitude_terrain *2 |  |           |  |
+| climb              | vfr_hud.climb      |  |           |  |
+| ?elevation         | altitude.altitude_terrain *2 |  | rangefinder.distance *3 |  |
 | wp                 |                     |  |           |  |
 | wpDistance         |                     |  |           |  |
 | homeDistance       |                     |  |           |  |
@@ -39,6 +39,7 @@ Arduplane - https://github.com/ArduPilot/ardupilot/blob/8a6661eeebad08f9420be40b
 
 *2 - Relative height and true height (elevation from terrain) shound be sent in the altitude message, but arduplane doesn't do that
 
+*3 rangefinder.distance is APM specific message
 
 ***
 

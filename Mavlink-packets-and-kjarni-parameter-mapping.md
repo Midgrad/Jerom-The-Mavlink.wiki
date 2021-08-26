@@ -7,7 +7,7 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | callsign           |                     |  |           |  |
 | type               | heartbeat.type      |  |           |  |
 | state              | heartbeat.system_status|  |           |  |
-| mode               | heartbeat.base_mode |  |           |  |
+| mode               | heartbeat.base_mode *4 |  |           |  |
 | modes              |                     | |           |  |
 | pitch              | attitude.pitch  | * 180 / PI||  |
 | roll               | attitude.roll      | * 180 / PI| |  | 
@@ -40,6 +40,8 @@ Arduplane - https://github.com/ArduPilot/ardupilot/blob/8a6661eeebad08f9420be40b
 *2 - Relative height and true height (elevation from terrain) shound be sent in the altitude message, but arduplane doesn't do that
 
 *3 rangefinder.distance is APM specific message
+
+*4 ArduPilot fills base_mode with ambigious data - https://github.com/ArduPilot/ardupilot/blob/8a6661eeebad08f9420be40b3fce111a994e7bbc/ArduPlane/GCS_Mavlink.cpp#L50
 
 ***
 

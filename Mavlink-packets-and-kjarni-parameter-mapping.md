@@ -21,7 +21,7 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | climb              | vfr_hud.climb      |  |           |  |
 | ?satelliteAltitude | altitude.altitude_amsl *2 |  | global_position.alt/ 1000 |  |
 | ?relativeHeight    | altitude.altitude_relative *2  |  |           |  |
-| ?elevation         | altitude.altitude_terrain *2 |  | rangefinder.distance *3 |  |
+| ?elevation         | altitude.altitude_terrain *2 |  | rangefinder.distance *3, global_position.relative_alt/ 1000 |  |
 | wp                 |                     |  |           |  |
 | wpDistance         |                     |  |           |  |
 | homeDistance       |                     |  |           |  |

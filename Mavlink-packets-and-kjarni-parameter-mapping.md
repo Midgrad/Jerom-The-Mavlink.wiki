@@ -11,7 +11,8 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | modes              |                     | |           |  |
 | pitch              | attitude.pitch  | * 180 / PI||  |
 | roll               | attitude.roll      | * 180 / PI| |  | 
-| heading            | attitude.yaw | * 180 / PI |  global_position.hdg/ 100  |  | 
+| yaw                | attitude.yaw  | * 180 / PI  |  | 
+| heading            | global_position.hdg | / 100 |    |  | 
 | course             | gps_raw.cog         | / 100 |    |  |
 | latitude           | global_position.lat | / 1e7 |   |  |
 | longitude          | global_position.lon | / 1e7 |   |  |
@@ -19,9 +20,9 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | ias                | ?vfr_hud.airspeed |  |           |  |
 | tas                | *1                    |  |           |  |
 | climb              | vfr_hud.climb      |  |           |  |
-| ?satelliteAltitude | altitude.altitude_amsl *2 |  | global_position.alt/ 1000 |  |
-| ?relativeHeight    | altitude.altitude_relative *2  |  |           |  |
-| ?elevation         | altitude.altitude_terrain *2 |  | rangefinder.distance *3, global_position.relative_alt/ 1000 |  |
+| altitudeAmsl       | altitude.altitude_amsl *2 |  | global_position.alt/ 1000 |  |
+| altitudeRelative   | altitude.altitude_relative *2  |  |           |  |
+| altitudeTerrain         | altitude.altitude_terrain *2 |  | rangefinder.distance *3, global_position.relative_alt/ 1000 |  |
 | wp                 | mission_current.seq |  |           |  |
 | wpDistance         | nav_controller_output.wp_dist |  |           |  |
 | homeDistance       |                     |  |           |  |

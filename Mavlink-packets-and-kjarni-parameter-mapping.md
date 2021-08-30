@@ -11,8 +11,8 @@ params are truncated, ex:  mavlink_heartbeat_t.base_mode = heartbeat.base_mode
 | modes              |                     | |           |  |
 | pitch              | attitude.pitch  | * 180 / PI||  |
 | roll               | attitude.roll      | * 180 / PI| |  | 
-| yaw                | attitude.yaw  | * 180 / PI  |  |  uses plane's local coordinate system
-| heading            | global_position.hdg | / 100 |    |  | uses GPS global coordinate system
+| yaw                | attitude.yaw  | * 180 / PI  |  |  uses plane's local coordinate system |
+| heading            | global_position.hdg | / 100 |  | uses GPS global coordinate system  | 
 | course             | gps_raw.cog         | / 100 |    |  |
 | latitude           | global_position.lat | / 1e7 |   |  |
 | longitude          | global_position.lon | / 1e7 |   |  |
